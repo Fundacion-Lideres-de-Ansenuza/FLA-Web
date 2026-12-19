@@ -73,3 +73,7 @@ next-env.d.ts
 .zencoder/
 skills/
 skills-lock.json
+
+# cloudflare
+.open-next/
+.wrangler/

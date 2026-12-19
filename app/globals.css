@@ -5,7 +5,7 @@ body {
   font-family: 'Inter', 'Helvetica Neue', Arial, 'sans-serif';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden !important;
+  overflow-x: clip !important;
 }
 
 p,
@@ -30,8 +30,17 @@ dd.text-center {
   text-justify: none !important;
 }
 
+/* Footer copy reads left-aligned, never justified */
+footer p,
+footer li,
+footer dd,
+footer blockquote {
+  text-align: left;
+  text-justify: none;
+}
+
 html {
-  overflow-x: hidden !important;
+  overflow-x: clip !important;
   scroll-behavior: smooth;
 }
 

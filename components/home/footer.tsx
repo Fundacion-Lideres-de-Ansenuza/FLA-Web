@@ -96,7 +96,7 @@ export default function Footer() {
         </div>
 
         {/* Footer Bottom */}
-        <div className="mt-20 pt-10 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center gap-6">
+        <div className="mt-20 pt-10 pb-12 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center gap-6">
           <p className="text-gray-500 text-base">
             {t('footer.copyright', { year: new Date().getFullYear() })}
           </p>
